@@ -26,6 +26,8 @@ export const documentPacks: DocumentPack[] = [
       "Company job description and familiarisation checklist for this ship",
       "Open requisitions you inherited — especially critical spares",
       "Last superintendent visit remarks that name the 2nd",
+      "Copies of last internal ISM audit engine items and last class/CMS survey status",
+      "Last PSC / ASI / SIRE / RISQ engine close-out file (even if the Chief holds the originals)",
     ],
     readyInHand: [
       "One ring-binder or tablet folder: critical tests, overdue PMS, defects, ORB last month, certificates list",

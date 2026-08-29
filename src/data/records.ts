@@ -175,4 +175,29 @@ export const records: RecordGuide[] = [
       { title: "IMO energy-efficiency / CII pages", url: "https://www.imo.org/en/OurWork/Environment/Pages/Improving%20the%20energy%20efficiency%20of%20ships.aspx", kind: "page", note: "SEEMP and CII framework." },
     ],
   },
+  {
+    slug: "bwm-record",
+    title: "Ballast water record book and BWMS log",
+    legal: "BWM Convention regulation B-2; MEPC.372(80) / later guidance on electronic record books as applied by flag. USCG and AMSA arrival rules as locally applied.",
+    who: "Deck usually writes the book. Engine owns the plant log: TRO/UV, filters, bypass, calibration. 2nd must be able to reconcile both.",
+    retention: "Two years on board and two years under company control is the convention baseline — keep longer if flag or a CIC is active.",
+    why: "Paris/Tokyo joint CIC and US/Australian arrivals treat a silent bypass as a convention failure. Impossible positions or zero TRO after a 'treatment' are false records.",
+    howToWrite: [
+      "Each ballast operation: tanks, volumes, start/stop, position, method (treatment / exchange / reception), BWMS mode.",
+      "Engine log: TRO or UV intensity, filter differential, any alarm and the action taken.",
+      "Bypass or contingency only with a written plan already sent to flag/class/office.",
+      "Corrections: single line, signed, dated — same discipline as the ORB.",
+    ],
+    sampleEntry:
+      "29-AUG-2026  BWMS UV mode  uptake 3P/3S  842 m³  start 06:10 stop 09:40  01°16.2'N 103°51.4'E  UV 85–92%  filter ΔP 0.4 bar  no bypass  plant: 3/E  book: 2/O  verified 2/E",
+    commonErrors: [
+      "Book says treated; plant log is blank or the unit was in bypass.",
+      "Calibration overdue on the TRO kit and nobody mentioned it.",
+      "Exchange claimed inside a port where it is prohibited.",
+    ],
+    resources: [
+      { title: "IMO Ballast Water Management", url: "https://www.imo.org/en/OurWork/Environment/Pages/BallastWaterManagement.aspx", kind: "page", note: "Convention and record-keeping framework." },
+      { title: "AMSA ballast water", url: "https://www.amsa.gov.au/marine-environment/ballast-water", kind: "page", note: "Australian arrival expectations." },
+    ],
+  },
 ];

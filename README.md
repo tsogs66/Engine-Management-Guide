@@ -40,7 +40,7 @@ npm start
 | `/assess` | Formative self-check |
 | `/syllabus` | Printable outline |
 | `/desk` | Field desk: findings, checklists, records, document packs |
-| `/findings` | Sample deficiencies, detainable items and ISM/vetting NCs |
+| `/findings` | Sample deficiencies, detainable items and ISM/vetting NCs (19 teaching examples) |
 | `/checklists` | Before/during/after lists for each inspection and each rank |
 | `/records` | ORB, engine log, changeover, PMS, rest hours, permits, SEEMP |
 | `/documents` | Ship and office document packs for 2nd and Chief |

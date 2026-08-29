@@ -346,6 +346,73 @@ export const findings: Finding[] = [
       { title: "ILO MLC 2006 text (ILO)", url: "https://www.ilo.org/international-labour-standards/maritime-labour-convention-2006", kind: "page", note: "Hours of rest and employment framework." },
     ],
   },
+  {
+    slug: "fire-doors-wedged",
+    title: "Fire doors and openings in fire-resisting divisions",
+    regimes: ["psc-paris", "psc-tokyo", "amsa", "uscg", "flag", "sire"],
+    codes: ["SOLAS II-2", "Paris MoU 1,609 findings in 2025 (3.1%)"],
+    severity: "detainable",
+    typicalWording:
+      "Fire door in engine-room casing / workshop / purifier room wedged open or does not self-close and latch. Openings in fire-resisting divisions not maintained. Hold-back hooks fitted contrary to SOLAS.",
+    why: "Paris MoU 2025 recorded fire doors as the single most frequent individual deficiency (1,609 / 3.1% of all findings). Fire safety as a group was 16.8% of all deficiencies. DNV's 2025 detention summaries list fire doors and openings in machinery spaces among the most common detainable items. A door that cannot close is a fire-spread path from the engine room.",
+    howFound:
+      "PSCO walks the stair and the workshop. A wooden wedge, a lashing, or a door that stops two centimetres short of the latch is enough. They will also look at the self-closer and the intumescent seal.",
+    secondAction:
+      "Remove every wedge. Repair closers before the port. Brief ratings that a hot workshop is not a reason to disable a fire door. Test self-close on the weekly fire-safety round and write the result.",
+    chiefAction:
+      "If a door must stay open for a lift or a job, it is a documented isolation with a fire watch — not a culture. Sample the casing doors yourself before a European or Australian call.",
+    closeOut:
+      "Door self-closes and latches on camera, closer adjusted or replaced, PMS job rewritten as a test, ISM NC if the same door was found last port.",
+    resources: [
+      { title: "Paris MoU Annual Report 2025 (press release)", url: "https://parismou.org/paris-mou-publishes-the-annual-report-of-2025/", kind: "page", note: "Fire doors 3.1%; fire safety 16.8% of all deficiencies." },
+      { title: "Paris MoU 2025 report commentary (Safety4Sea)", url: "https://safety4sea.com/paris-mou-annual-report-2025-detentions-and-bans-rise-as-fire-safety-tops-psc-deficiencies/", kind: "page", note: "16,474 inspections; 688 detentions; fire doors still first at item level." },
+      { title: "DNV: PSC Q2 2025 detention summary", url: "https://www.dnv.com/news/2025/port-state-control-a-summary-of-q2-detentions/", kind: "page", note: "Fire doors, dampers, QCVs and fixed fire systems in detainable fire-safety cluster." },
+    ],
+  },
+  {
+    slug: "bwts-records",
+    title: "Ballast water management system or record book defective",
+    regimes: ["psc-paris", "psc-tokyo", "amsa", "uscg", "sire"],
+    codes: ["BWM Convention", "Paris/Tokyo joint CIC theme"],
+    severity: "deficiency",
+    typicalWording:
+      "Ballast water record book entries inconsistent with BWMS operation log / GPS. Treatment system in bypass without a documented contingency. Crew unable to demonstrate sampling or TRO reading.",
+    why: "Paris and Tokyo ran a joint CIC on ballast water. USCG and AMSA both treat an inoperable BWMS as a convention failure. Engine officers own the plant even when deck owns the book.",
+    howFound:
+      "Ask the 2nd or 3rd to start the BWMS, show the last TRO/UV reading, and reconcile three ballast operations with the record book and the noon position.",
+    secondAction:
+      "Know the ship's treatment mode, filters, TRO kit calibration and the contingency if the unit fails on arrival. Do not invent a treatment that the log cannot support.",
+    chiefAction:
+      "If the BWMS is degraded, the Master, office and often flag/class already have a written plan — not a silent bypass.",
+    closeOut:
+      "Working demonstration, reconciled book, spare parts or class-agreed contingency, and a briefing record for deck and engine.",
+    resources: [
+      { title: "IMO Ballast Water Management", url: "https://www.imo.org/en/OurWork/Environment/Pages/BallastWaterManagement.aspx", kind: "page", note: "Convention framework and record-keeping." },
+      { title: "AMSA ballast water management", url: "https://www.amsa.gov.au/marine-environment/ballast-water", kind: "page", note: "Australian arrival expectations." },
+    ],
+  },
+  {
+    slug: "sewage-msd",
+    title: "Sewage treatment plant or MSD not operational",
+    regimes: ["uscg", "psc-paris", "psc-tokyo", "amsa", "flag"],
+    codes: ["MARPOL Annex IV", "USCG 33 CFR 159"],
+    severity: "deficiency",
+    typicalWording:
+      "Sewage treatment plant inoperative / chlorination not evidenced / overboard valve not secured as required. MSD certification expired or unit bypassed to overboard.",
+    why: "USCG treats sewage as an environmental exam item alongside OWS. Annex IV failures are written in Paris and Tokyo and can expand into ISM if the plant has been silently bypassed.",
+    howFound:
+      "Look at the unit, the overboard lock, the chemical log, and whether the crew can explain the mode in a special area.",
+    secondAction:
+      "Keep the unit on the PMS with chemical residuals or maker parameters. The 4th should be able to show the mode without you.",
+    chiefAction:
+      "A dead STP with an open overboard is a pollution case, not a spare-part story. Report it before a US or Australian port.",
+    closeOut:
+      "Operational test, chemical/residual record, overboard secured as designed, and a defect if parts are outstanding.",
+    resources: [
+      { title: "IMO MARPOL Annex IV — sewage", url: "https://www.imo.org/en/OurWork/Environment/Pages/Sewage-Default.aspx", kind: "page", note: "Discharge standards and special areas." },
+      { title: "USCG Marine Sanitation Devices (overview)", url: "https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/Office-of-Operating-and-Environmental-Standards-CG-OES/", kind: "page", note: "US MSD policy entry point." },
+    ],
+  },
 ];
 
 export function findingsForRegime(slug: string) {

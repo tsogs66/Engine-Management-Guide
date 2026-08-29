@@ -18,7 +18,7 @@ const groups = [
     title: "Port State Control",
     items: [
       "IMO guidance for PSCOs on inspection of ship's machinery and maintenance (submissions associated with China, Caribbean MoU, Indian Ocean MoU, Tokyo MoU).",
-      "Paris MoU Annual Reports — recurring ISM, fire-door, engine-room cleanliness and electrical deficiencies.",
+      "Paris MoU Annual Report 2025 — 16,474 inspections, 688 detentions (4.18%), fire safety 16.8%, fire doors 1,609 (3.1%), ISM 2,322 (4.5%), ER cleanliness 654, electrical 646.",
       "Tokyo MoU Annual Reports — machinery maintenance, fire-safety CIC 2023 (drills as the weak item), post-pandemic under-performing ships.",
       "AMSA Marine Notice 2024/08 Planned Maintenance on Ships; AMSA Maritime Safety Awareness Bulletin Issue 20; AMSA deficiency codes 13101/13102/18420.",
       "USCG Marine Safety Manual PSC policy; USCG Safety Alert on fuel-oil quick-closing valves; 2024 Enhanced Examination Program on engine-room fire safety (QCV, ventilation stops, lagging).",
