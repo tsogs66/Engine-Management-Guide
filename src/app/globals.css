@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy-950: #061018;
+  --navy-900: #0a1a28;
+  --navy-800: #102536;
+  --navy-700: #18344a;
+  --brass: #c4a35a;
+  --brass-dim: #9a7d3d;
+  --foam: #e8eef4;
+  --mist: #b7c5d3;
+  --sea: #2a9d8f;
+  --alert: #d97757;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foam);
+  background: var(--navy-950);
+  font-feature-settings: "ss01", "kern";
+}
+
+::selection {
+  background: color-mix(in oklab, var(--brass) 45%, transparent);
+  color: var(--navy-950);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(196, 163, 90, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(196, 163, 90, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.prose-course h2 {
+  @apply font-serif text-2xl text-foam mt-10 mb-3;
+}
+
+.prose-course h3 {
+  @apply font-serif text-xl text-brass mt-8 mb-2;
+}
+
+.prose-course p {
+  @apply text-mist leading-relaxed mb-4;
+}
+
+.prose-course ul {
+  @apply list-disc pl-5 text-mist space-y-2 mb-4;
+}
+
+.level-know {
+  @apply bg-sky-500/15 text-sky-200 border-sky-400/30;
+}
+.level-do {
+  @apply bg-teal-500/15 text-teal-200 border-teal-400/30;
+}
+.level-lead {
+  @apply bg-amber-500/15 text-amber-100 border-amber-400/30;
+}
+.level-prove {
+  @apply bg-rose-500/15 text-rose-100 border-rose-400/30;
+}
