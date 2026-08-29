@@ -1,4 +1,7 @@
 import { inspections } from "@/data/inspections";
+import { checklistsForRegime } from "@/data/checklists";
+import { findingsForRegime } from "@/data/findings";
+import { Badge } from "@/components/ui/badge";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 
@@ -24,6 +27,8 @@ export default async function InspectionPage({
   const { slug } = await params;
   const item = inspections.find((i) => i.slug === slug);
   if (!item) notFound();
+  const relatedFindings = findingsForRegime(item.slug);
+  const relatedLists = checklistsForRegime(item.slug);
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 md:px-6">
@@ -79,6 +84,44 @@ export default async function InspectionPage({
           ))}
         </ul>
       </section>
+      <section className="mt-10">
+        <h2 className="font-serif text-2xl text-foam">Checklists for this inspection</h2>
+        <ul className="mt-3 space-y-2">
+          {relatedLists.map((list) => (
+            <li key={list.slug}>
+              <Link
+                href={`/checklists/${list.slug}`}
+                className="text-brass hover:text-brass-bright"
+              >
+                {list.title}
+              </Link>
+              <span className="block text-sm text-mist">{list.items.length} checks</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {relatedFindings.length ? (
+        <section className="mt-10">
+          <h2 className="font-serif text-2xl text-foam">
+            Sample deficiencies and NCs seen here
+          </h2>
+          <div className="mt-4 space-y-3">
+            {relatedFindings.map((finding) => (
+              <Link
+                key={finding.slug}
+                href={`/findings/${finding.slug}`}
+                className="block rounded-lg border border-white/10 p-4 hover:border-brass/40"
+              >
+                <Badge className="border-alert/30 text-alert">{finding.severity}</Badge>
+                <p className="mt-2 text-foam">{finding.title}</p>
+                <p className="mt-1 text-sm text-mist">{finding.typicalWording}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       <section className="mt-8">
         <h2 className="font-serif text-2xl text-foam">Sources used for this desk</h2>
         <ul className="mt-3 space-y-3">

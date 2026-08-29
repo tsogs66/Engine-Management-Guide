@@ -101,6 +101,18 @@ export default function SyllabusPage() {
 
       <section className="mt-12">
         <h2 className="font-serif text-2xl text-foam print:text-black">
+          Field desk
+        </h2>
+        <ul className="mt-3 list-disc space-y-1 pl-5 text-mist print:text-neutral-800">
+          <li>Deficiency and NC library with typical wordings and close-out evidence.</li>
+          <li>Checklists: universal pre-arrival, each regime, daily 2nd/Chief, takeover files.</li>
+          <li>Record-keeping: ORB Part I, engine log, changeover, PMS, rest hours, PTW, SEEMP.</li>
+          <li>Document packs for 2nd Engineer, Chief Engineer, and shared statutory files.</li>
+        </ul>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="font-serif text-2xl text-foam print:text-black">
           Assessment model
         </h2>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-mist print:text-neutral-800">

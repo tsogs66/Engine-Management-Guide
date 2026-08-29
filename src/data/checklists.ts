@@ -1,0 +1,257 @@
+import type { Checklist } from "@/lib/types";
+
+export const checklists: Checklist[] = [
+  {
+    slug: "universal-pre-arrival",
+    title: "Universal engine-room pre-arrival (every port)",
+    kind: "engine-room",
+    audience: "2nd Engineer leads; Chief samples before the pilot",
+    regimes: ["psc-paris", "psc-tokyo", "amsa", "uscg", "flag", "class", "sire", "rightship", "cdi", "other-vetting"],
+    summary:
+      "The same plant sails every ocean. Do this the day before every call. Items marked detainable are on the IMO PSC example list or a published national focus.",
+    items: [
+      { id: "u1", when: "before", owner: "2nd", detainable: true, text: "Walk tank tops, bilges, drip trays and lagging. No free oil, no oil-soaked exhaust insulation." },
+      { id: "u2", when: "before", owner: "2nd", detainable: true, text: "Start emergency fire pump; record suction/discharge pressure and start method." },
+      { id: "u3", when: "before", owner: "2nd", detainable: true, text: "Start emergency generator (off-load; on-load if SMS and safety allow). Confirm fuel, batteries, sequence." },
+      { id: "u4", when: "before", owner: "2nd", detainable: true, text: "Steering gear: wheelhouse, local and emergency positions; communication tested." },
+      { id: "u5", when: "before", owner: "2nd", detainable: true, text: "Operate at least one FO QCV that will not starve a running engine; visually check the rest. None wired or wedged." },
+      { id: "u6", when: "before", owner: "2nd", detainable: true, text: "Machinery-space ventilation remote stops work from outside the space." },
+      { id: "u7", when: "before", owner: "2nd", detainable: true, text: "Fire dampers and funnel flaps close, marked open/closed, operators free." },
+      { id: "u8", when: "before", owner: "3rd", detainable: true, text: "Standby generator starts, load-shares or is ready; no silent 'do not start' cardboard." },
+      { id: "u9", when: "before", owner: "4th", detainable: true, text: "OWS ready for demonstration; overboard locked when not in use; piping matches IOPP diagram." },
+      { id: "u10", when: "before", owner: "Chief", detainable: true, text: "ORB Part I reconciles with soundings, incinerator and reception receipts. No empty lines, no impossible numbers." },
+      { id: "u11", when: "before", owner: "2nd", text: "Critical PMS overdue list printed; every overdue has a written reason and a defect if it is critical." },
+      { id: "u12", when: "before", owner: "Chief", text: "Open defects, conditions of class and last PSC/vetting close-outs in one folder." },
+      { id: "u13", when: "before", owner: "Chief", text: "Certificates: IOPP, IAPP, IEE, SEEMP, BWM, SMC, Class status — dates known without opening the box." },
+      { id: "u14", when: "before", owner: "2nd", text: "SOPEP locker, oil-spill gear and 'Discharge of Oil Prohibited' placards in place." },
+      { id: "u15", when: "during", owner: "Chief", text: "Opening meeting: declare known defects. Do not hide." },
+      { id: "u16", when: "during", owner: "2nd", text: "Escort; offer safe tests; refuse any test that would black out a running machine — with a reason." },
+      { id: "u17", when: "after", owner: "Chief", text: "Close-out notes, photos, office/flag/class notices the same day." },
+    ],
+  },
+  {
+    slug: "psc-paris",
+    title: "Paris MoU — engine-room inspection checklist",
+    kind: "inspection",
+    audience: "Chief + 2nd before European / North Atlantic ports",
+    regimes: ["psc-paris"],
+    summary:
+      "Aligned to Paris MoU 2025 high-count items (fire safety 16.8%, SOLAS II-1 11.6%, ISM 4.5%, fire doors, ER cleanliness, electrical) and IMO detainable examples.",
+    items: [
+      { id: "p1", when: "before", owner: "2nd", detainable: true, text: "Fire doors and ER boundary openings close and latch; no wedged-open fire doors." },
+      { id: "p2", when: "before", owner: "2nd", detainable: true, text: "ER cleanliness and lagging — treat as detainable, not cosmetic." },
+      { id: "p3", when: "before", owner: "ETO/3rd", text: "Electrical covers, mats, no taped earth-fault alarms, no temporary cables without approval." },
+      { id: "p4", when: "before", owner: "Chief", text: "Last-port deficiencies closed with evidence. A European detention follows you into Asia." },
+      { id: "p5", when: "before", owner: "Chief", text: "Rest-hour and SEA files ready if MLC is sampled." },
+      { id: "p6", when: "during", owner: "2nd", detainable: true, text: "Be ready for emergency fire pump, EDG, steering, QCV and a fire drill — drills were the weak 2023 CIC item." },
+      { id: "p7", when: "during", owner: "Chief", text: "If clear grounds appear, expect a more detailed inspection of UMS alarms and stand-by plant." },
+    ],
+  },
+  {
+    slug: "psc-tokyo",
+    title: "Tokyo MoU — engine-room inspection checklist",
+    kind: "inspection",
+    audience: "Chief + 2nd before Singapore, Japan, Korea, China, HK, Vietnam, NZ",
+    regimes: ["psc-tokyo"],
+    summary:
+      "Tokyo has flagged machinery maintenance, fire safety and under-performing ships. Treat Singapore, Tokyo, Busan and Shanghai as high-competence ports.",
+    items: [
+      { id: "t1", when: "before", owner: "2nd", detainable: true, text: "Main and auxiliary engines: hours, leaks, last overhaul evidence." },
+      { id: "t2", when: "before", owner: "2nd", detainable: true, text: "Fire dampers and drills — Tokyo CIC 2023 found drills weakest." },
+      { id: "t3", when: "before", owner: "4th", detainable: true, text: "OWS demonstration by the assigned junior, not only the 2nd." },
+      { id: "t4", when: "before", owner: "Chief", text: "BWM records as ready as the ORB (joint CIC theme with Paris)." },
+      { id: "t5", when: "before", owner: "2nd", text: "Running-hour files that match the PMS clock." },
+      { id: "t6", when: "during", owner: "Juniors", text: "Answer in the working language: how to start OWS, generator, EDG." },
+    ],
+  },
+  {
+    slug: "amsa",
+    title: "AMSA — planned-maintenance and engine-room checklist",
+    kind: "inspection",
+    audience: "Chief owns; 2nd prepares the evidence pack",
+    regimes: ["amsa"],
+    summary:
+      "Marine Notice 2024/08 is a standing focus, not a CIC. Maintenance defects are used as ISM evidence. Class may be required to attend. Rectification after detention is physical attendance.",
+    items: [
+      { id: "a1", when: "before", owner: "Chief", detainable: true, text: "Critical-equipment list with last test parameters (not ticks): ME, AE, steering, EDG, emergency fire pump, QCV, stand-by SW/FO/LO pumps." },
+      { id: "a2", when: "before", owner: "2nd", detainable: true, text: "PMS overdue report printed. Every critical overdue has a defect and an office answer." },
+      { id: "a3", when: "before", owner: "2nd", detainable: true, text: "Fire dampers operated and internally inspected — ClassNK/AMSA detainable pattern." },
+      { id: "a4", when: "before", owner: "Chief", text: "Any degraded propulsion already reported to class, flag and AMSA (incident form as required)." },
+      { id: "a5", when: "before", owner: "Chief", text: "No cardboard isolations. Documented LOTO only." },
+      { id: "a6", when: "during", owner: "Chief", text: "If AMSA doubts fitness for the coastal/ocean passage, be ready for class attendance — not an argument." },
+      { id: "a7", when: "after", owner: "Chief", text: "Detention close-out is a physical survey. Do not plan a remote tick." },
+    ],
+  },
+  {
+    slug: "uscg",
+    title: "USCG — engine-room exam checklist",
+    kind: "inspection",
+    audience: "Chief + 2nd + 4th before any US port",
+    regimes: ["uscg"],
+    summary:
+      "PSC B is documents plus a walk and may expand. PSC A includes tests and drills. OWS and ORB can become a criminal case. QCVs must never be blocked.",
+    items: [
+      { id: "c1", when: "before", owner: "4th", detainable: true, text: "OWS: IMO/CG label, monitor record/tape, operational test from dirty-water tank, overboard sealed when idle." },
+      { id: "c2", when: "before", owner: "Chief", detainable: true, text: "ORB Part I vs soundings vs reception receipts — one story." },
+      { id: "c3", when: "before", owner: "2nd", detainable: true, text: "QCV remote station: choose a safe valve to offer; none wired." },
+      { id: "c4", when: "before", owner: "2nd", detainable: true, text: "Machinery ventilation remote stops." },
+      { id: "c5", when: "before", owner: "2nd", detainable: true, text: "Lagging free of oil; hot-surface protection complete." },
+      { id: "c6", when: "before", owner: "2nd", text: "Bilges: oil, structure, strum boxes. Placards posted." },
+      { id: "c7", when: "before", owner: "Chief", text: "MSD / sewage in date. Voyage damage already reported to class/flag." },
+      { id: "c8", when: "during", owner: "Chief", text: "Refuse a QCV test that would kill a running generator; offer another valve." },
+    ],
+  },
+  {
+    slug: "class",
+    title: "Class annual / CMS — engine-room checklist",
+    kind: "inspection",
+    audience: "2nd prepares openings; Chief owns due dates",
+    regimes: ["class"],
+    summary:
+      "Annual is a general examination plus tests. Special is a re-verification. CMS credit needs files.",
+    items: [
+      { id: "k1", when: "before", owner: "Chief", text: "Survey status one-pager: overdue, due in 90 days, conditions, memoranda." },
+      { id: "k2", when: "before", owner: "2nd", text: "Measurement sheets and oil analysis for any CMS item you will claim." },
+      { id: "k3", when: "before", owner: "2nd", text: "Spaces open, lighting, isolations, try-out plan." },
+      { id: "k4", when: "during", owner: "2nd", text: "Do not offer lunch before the crankcase door." },
+      { id: "k5", when: "after", owner: "Chief", detainable: true, text: "Conditions of class get owners and due dates the same day — overdue conditions become PSC certificate problems." },
+    ],
+  },
+  {
+    slug: "flag",
+    title: "Flag ASI / ISM audit — engine-room checklist",
+    kind: "inspection",
+    audience: "Chief walks with the inspector",
+    regimes: ["flag"],
+    summary:
+      "Liberian-style checklists look at leaks, lighting, alarms, guards, OMD, sea chest and bilges even if class was last month. Overdue ASI can be an ISM NC (e.g. Bahamas MN 91).",
+    items: [
+      { id: "f1", when: "before", owner: "2nd", text: "ME/AE free of oil and water leaks; guards on; lighting and ventilation healthy." },
+      { id: "f2", when: "before", owner: "2nd", text: "Alarm panel lamps and OMD healthy." },
+      { id: "f3", when: "before", owner: "Chief", text: "Internal audit, last Master's/Chief's review, defect reports to the company — not copy-paste." },
+      { id: "f4", when: "before", owner: "Chief", text: "ASI due date known. Certificates match the registry database." },
+      { id: "f5", when: "during", owner: "Chief", text: "Treat like PSC. Close items before they become the next MoU deficiency." },
+    ],
+  },
+  {
+    slug: "sire",
+    title: "SIRE 2.0 — engine and steering checklist",
+    kind: "inspection",
+    audience: "All engineers and ratings who may be interviewed",
+    regimes: ["sire"],
+    summary:
+      "Hardware + process + human. Watch OCIMF technical videos with the crew before the inspector. Findings can lose a fixture without a detention.",
+    items: [
+      { id: "s1", when: "before", owner: "Chief", text: "Standing Orders + Daily Orders posted; every engineer signed; orders match this tanker." },
+      { id: "s2", when: "before", owner: "2nd", text: "Propulsion, steering, thruster and power tests at critical points — checklists and log entries exist." },
+      { id: "s3", when: "before", owner: "2nd", text: "Rounds logged. UMS entry / dead-man / engineers' alarm tested and recorded." },
+      { id: "s4", when: "before", owner: "2nd", text: "Daily engine-log evidence of machinery-space manning mode for the voyage." },
+      { id: "s5", when: "before", owner: "Chief", text: "Bunker sampling and fuel-changeover records for the last ECA/DECA." },
+      { id: "s6", when: "before", owner: "ETO", text: "Switchboard mats, insulation monitors, earth-fault policy understood." },
+      { id: "s7", when: "before", owner: "Chief", text: "Officer matrix on OCIMF database matches today's crew list. Company engineering audit as declared on PIQ." },
+      { id: "s8", when: "during", owner: "All", text: "Ratings can show SOPEP locker and fuel-leak action. Nobody is hidden." },
+    ],
+  },
+  {
+    slug: "rightship",
+    title: "RightShip RISQ — machinery and documents checklist",
+    kind: "inspection",
+    audience: "Chief (ER) + Master (matrix)",
+    regimes: ["rightship"],
+    summary:
+      "Dry-cargo commercial inspection. Matrix findings happen before the turbocharger walk.",
+    items: [
+      { id: "r1", when: "before", owner: "Chief", text: "Officer matrix: Chief and 2nd names, CoC, time in rank, CRA < 3 months." },
+      { id: "r2", when: "before", owner: "Office/Chief", text: "No same-day Chief and 2nd change without documented sister-ship procedure." },
+      { id: "r3", when: "before", owner: "2nd", text: "ER housekeeping, leaks, critical-machinery records, steering, sounding pipes, portable lights." },
+      { id: "r4", when: "before", owner: "4th", text: "OWS and pollution-prevention equipment ready for interview." },
+      { id: "r5", when: "during", owner: "Ratings", text: "Enclosed-space and spill questions are normal." },
+    ],
+  },
+  {
+    slug: "cdi",
+    title: "CDI — engine-department interview checklist",
+    kind: "inspection",
+    audience: "Every engineer officer",
+    regimes: ["cdi"],
+    summary:
+      "CDI 6.5 interviews knowledge. 6.5.1 standing orders is never N/A. Practice interviews, not only painting.",
+    items: [
+      { id: "d1", when: "before", owner: "All E/O", text: "Explain company procedures and the Chief's standing orders in the working language." },
+      { id: "d2", when: "before", owner: "All E/O", text: "UMS responsibility changeover rehearsed at this crew change." },
+      { id: "d3", when: "before", owner: "Chief", text: "Alternative-fuel training evidence if not on conventional HFO/distillate only." },
+      { id: "d4", when: "during", owner: "All E/O", text: "Answer the SMS as you work. 'N/A' on familiarity is not allowed." },
+    ],
+  },
+  {
+    slug: "second-daily",
+    title: "2nd Engineer — daily / weekly engine-room checklist",
+    kind: "engine-room",
+    audience: "Promoting 3rd and serving 2nd",
+    regimes: [],
+    summary:
+      "This is the job. Inspection checklists are only this list done every day.",
+    items: [
+      { id: "2a", when: "before", owner: "2nd", text: "Morning rounds before the worklist: bilges, leaks, hot surfaces, air bottles, FO/DO service tanks, stern tube, yesterday's unfinished jobs." },
+      { id: "2b", when: "before", owner: "2nd", text: "Publish the day's worklist with the Chief: jobs, isolations, permits, names." },
+      { id: "2c", when: "during", owner: "2nd", text: "Toolbox talk: hazard, isolation, stop-work. You are the isolator of record." },
+      { id: "2d", when: "during", owner: "2nd", text: "Close PMS the same day with hours, measurements and the person who did the work." },
+      { id: "2e", when: "during", owner: "2nd", text: "Arrival/departure: telegraph, steering all positions, starting air, standby generator, shaft tunnel, QCV not isolated shut." },
+      { id: "2f", when: "after", owner: "2nd", text: "Engine log: parameters, manning mode (UMS/manned), bunkers/lube ROB to the Chief." },
+      { id: "2g", when: "after", owner: "2nd", text: "Weekly: scavenge inspection, emergency plant tests, damper operation, rest-hour honesty vs worklist." },
+    ],
+  },
+  {
+    slug: "chief-daily",
+    title: "Chief Engineer — daily command checklist",
+    kind: "engine-room",
+    audience: "Promoting 2nd and serving Chief",
+    regimes: [],
+    summary:
+      "You no longer do every skilled job. You sample, sign and decide whether the ship can sail.",
+    items: [
+      { id: "3a", when: "before", owner: "Chief", text: "Walk the plant at least once per watch cycle. Read Daily Orders you wrote." },
+      { id: "3b", when: "before", owner: "Chief", text: "Approve worklist, PTW and any PMS interval departure." },
+      { id: "3c", when: "during", owner: "Chief", text: "Sign ORB, bunker documents and defect reports. Impossible numbers are not entered." },
+      { id: "3d", when: "during", owner: "Chief", text: "Brief the Master: fuel, water, lube, critical defects, survey windows, residual redundancy." },
+      { id: "3e", when: "after", owner: "Chief", text: "Sample one PMS job and one rest-hour sheet. Appraise isolation discipline, not only speed." },
+      { id: "3f", when: "after", owner: "Chief", text: "Monthly technical report: facts, risk, options, a decision you need from the office." },
+    ],
+  },
+  {
+    slug: "takeover-second",
+    title: "Takeover file — first contract as 2nd Engineer",
+    kind: "takeover",
+    audience: "Off-signing and on-signing 2nd",
+    regimes: [],
+    summary:
+      "Capstone evidence. Treat day three as if AMSA boarded at 08:00.",
+    items: [
+      { id: "ts1", when: "before", owner: "2nd", text: "Critical defects, overdue PMS, open permits, spare-part pipeline." },
+      { id: "ts2", when: "before", owner: "2nd", text: "Bunker and lube figures, ORB state, survey windows." },
+      { id: "ts3", when: "before", owner: "2nd", text: "Standing orders signed. People: competence and rest." },
+      { id: "ts4", when: "before", owner: "2nd", text: "Next port inspection risk: AMSA, USCG, Paris, Tokyo, vetting." },
+      { id: "ts5", when: "during", owner: "2nd", text: "Agree night call-out with the Chief and who meets the inspector." },
+    ],
+  },
+  {
+    slug: "takeover-chief",
+    title: "30-day command file — first contract as Chief",
+    kind: "takeover",
+    audience: "New Chief Engineer",
+    regimes: [],
+    summary:
+      "If the first month only exists in your head, you are still a 2nd with a new title.",
+    items: [
+      { id: "tc1", when: "before", owner: "Chief", text: "Vessel-specific Standing Orders signed before anyone stands a watch." },
+      { id: "tc2", when: "before", owner: "Chief", text: "Survey and certificate status; open defects and conditions." },
+      { id: "tc3", when: "before", owner: "Chief", text: "Last three inspection reports with close-out." },
+      { id: "tc4", when: "during", owner: "Chief", text: "Bunker/lube strategy 30 days; rest-hour spot check; training plan." },
+      { id: "tc5", when: "after", owner: "Chief", text: "One emergency drill with findings; letter to the Master on residual risk; one decision request to the office." },
+    ],
+  },
+];
+
+export function checklistsForRegime(slug: string) {
+  return checklists.filter((c) => c.regimes.includes(slug) || c.slug === "universal-pre-arrival");
+}

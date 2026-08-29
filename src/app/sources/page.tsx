@@ -22,6 +22,9 @@ const groups = [
       "Tokyo MoU Annual Reports — machinery maintenance, fire-safety CIC 2023 (drills as the weak item), post-pandemic under-performing ships.",
       "AMSA Marine Notice 2024/08 Planned Maintenance on Ships; AMSA Maritime Safety Awareness Bulletin Issue 20; AMSA deficiency codes 13101/13102/18420.",
       "USCG Marine Safety Manual PSC policy; USCG Safety Alert on fuel-oil quick-closing valves; 2024 Enhanced Examination Program on engine-room fire safety (QCV, ventilation stops, lagging).",
+      "IMO Procedures for Port State Control, Res. A.1185(33) (PDF) — detainable-deficiency examples including propulsion, ER cleanliness, steering; later updated by A.1206(34).",
+      "MEPC.1/Circ.736/Rev.2 — official worked examples for Oil Record Book Part I codes C–I.",
+      "OCIMF SIRE 2.0 technical training videos (CVIQ, question types, recording observations).",
     ],
   },
   {

@@ -15,9 +15,12 @@ export default function InspectionsPage() {
       <p className="mt-4 max-w-3xl text-lg text-mist">
         One plant. Many visitors. A 2nd Engineer escorts and demonstrates. A
         Chief Engineer commands the meeting, the safe tests, and the close-out.
-        Open a regime to see engine-room focus, officer jobs, and detainable
-        items drawn from published MoU, AMSA, USCG, class, flag and vetting
-        material.
+        Each regime now opens with detainable focus, a linked checklist, and
+        sample deficiency wordings. The full library lives on the{" "}
+        <Link href="/desk" className="text-brass hover:text-brass-bright">
+          Field desk
+        </Link>
+        .
       </p>
       <div className="mt-10 grid gap-4 md:grid-cols-2">
         {inspections.map((item) => (

@@ -75,3 +75,68 @@ export type RankRole = {
   inspectionWork: string[];
   promotionGap: string;
 };
+
+export type Severity = "deficiency" | "detainable" | "nc" | "observation";
+
+export type ResourceLink = {
+  title: string;
+  url: string;
+  kind: "document" | "video" | "page";
+  note: string;
+};
+
+export type Finding = {
+  slug: string;
+  title: string;
+  regimes: string[];
+  codes: string[];
+  severity: Severity;
+  typicalWording: string;
+  why: string;
+  howFound: string;
+  secondAction: string;
+  chiefAction: string;
+  closeOut: string;
+  resources: ResourceLink[];
+};
+
+export type ChecklistItem = {
+  id: string;
+  when: "before" | "during" | "after";
+  text: string;
+  owner: string;
+  detainable?: boolean;
+};
+
+export type Checklist = {
+  slug: string;
+  title: string;
+  kind: "inspection" | "engine-room" | "office" | "takeover";
+  audience: string;
+  regimes: string[];
+  summary: string;
+  items: ChecklistItem[];
+};
+
+export type RecordGuide = {
+  slug: string;
+  title: string;
+  legal: string;
+  who: string;
+  retention: string;
+  why: string;
+  howToWrite: string[];
+  sampleEntry: string;
+  commonErrors: string[];
+  resources: ResourceLink[];
+};
+
+export type DocumentPack = {
+  slug: string;
+  rank: "second" | "chief" | "both";
+  title: string;
+  summary: string;
+  shipDocs: string[];
+  officeDocs: string[];
+  readyInHand: string[];
+};

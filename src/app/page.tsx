@@ -139,6 +139,38 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
+            <h2 className="font-serif text-3xl text-foam">Field desk</h2>
+            <p className="mt-3 max-w-2xl text-mist">
+              Sample deficiency wordings, detainable-focus checklists, ORB and
+              logbook guides, and the document pack for 2nd and Chief.
+            </p>
+          </div>
+          <Button href="/desk" variant="ghost">
+            Open field desk
+          </Button>
+        </div>
+        <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            ["/findings", "Deficiencies & NCs"],
+            ["/checklists", "Checklists"],
+            ["/records", "Logbooks"],
+            ["/documents", "Document packs"],
+          ].map(([href, label]) => (
+            <Link
+              key={href}
+              href={href}
+              className="rounded-lg border border-white/10 px-4 py-3 text-sm text-foam hover:border-brass/40"
+            >
+              {label}
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-t border-brass/15">
+        <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
             <h2 className="font-serif text-3xl text-foam">
               Europe-to-Asia case studies
             </h2>
@@ -166,6 +198,7 @@ export default function HomePage() {
               <p className="mt-2 text-sm text-mist">{item.vesselType}</p>
             </Link>
           ))}
+        </div>
         </div>
       </section>
     </div>

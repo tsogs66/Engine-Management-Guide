@@ -11,6 +11,7 @@ const links = [
   { href: "/tracks/chief", label: "2nd → Chief" },
   { href: "/roles", label: "Officer roles" },
   { href: "/inspections", label: "Inspections" },
+  { href: "/desk", label: "Field desk" },
   { href: "/cases", label: "Case studies" },
   { href: "/assess", label: "Self-check" },
   { href: "/syllabus", label: "Full syllabus" },
