@@ -53,3 +53,17 @@ npm start
 3. Do not tick an objective until you can show the evidence on this ship.
 4. Use the inspection desk before the next Australian, US, European or Asian port.
 5. Finish the capstone with a takeover file (2nd) or a 30-day command file (Chief).
+
+## Publish to Vercel
+
+This is a standard Next.js app. No environment variables are required.
+
+1. Push `main` to [tsogs66/Engine-Management-Guide](https://github.com/tsogs66/Engine-Management-Guide).
+2. Open [vercel.com/new](https://vercel.com/new) and sign in with **GitHub** (the same account that owns the repo).
+3. Import **Engine-Management-Guide**.
+4. Leave the defaults: Framework **Next.js**, build `npm run build`, output the Next.js default.
+5. Click **Deploy**. When it finishes, open the `*.vercel.app` URL.
+
+Every later push to `main` rebuilds production automatically. Preview deployments are created for other branches.
+
+You can also click **Publish** in this Cursor chat. That path signs you into Vercel from Cursor. For a personal GitHub repo, importing on vercel.com (steps above) is the simpler route and works on the Hobby plan.
